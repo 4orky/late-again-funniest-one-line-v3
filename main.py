@@ -29,6 +29,12 @@
 # Determinism is deliberate: the same list always picks the same line,
 # because a tie keeps the earlier draft and a shorter line wins a tie
 # on total, so no run of the program can surprise the entry file.
+# The tie rule in one example: the toaster draft and the mattress draft
+# both total 45, and the mattress line is the shorter of the two, so it
+# ranks above the toaster; had they tied on length as well, the toaster
+# would keep its place because it appears first in the list. Shorter
+# wins a tie on total because the brief rewards tightness, and keeping
+# the earlier draft on a full tie keeps the result stable across runs.
 
 from pathlib import Path
 import hashlib
