@@ -15,6 +15,20 @@
 # its own words, and its total falls from 47 to 46. The ranking helper was
 # also simplified to carry each total alongside its text instead of
 # rebuilding a lookup to find the margin.
+# Why the winner wins, weight by weight: it is excuse-shaped (a door
+# that tests you is a reason to be late, not a joke about lateness),
+# it needs no setup (the image is complete in the first clause), it
+# keeps a straight face (a person could say this to a boss and mean
+# every word), its premise is one the field will not be using (nobody
+# else gives their front door a humanity test), and it is tight (two
+# sentences, eighty-five characters, nothing bolted on). The runner-up
+# loses on the second weight: a printer printing a resignation asks
+# the reader to supply a leap before the laugh lands. That is the whole
+# contest in one comparison: the winner lands on the first read, the
+# runner-up needs a second thought, and a boss gives you one read.
+# Determinism is deliberate: the same list always picks the same line,
+# because a tie keeps the earlier draft and a shorter line wins a tie
+# on total, so no run of the program can surprise the entry file.
 
 from pathlib import Path
 import hashlib
